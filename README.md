@@ -2,8 +2,6 @@
 
 ### Electronics & Communication Engineering Student | Aspiring Developer | Tech Enthusiast
 
-LIVE URL https://nithi-personal-portfolio.onrender.com
-
 ---
 
 ## 🚀 About Me
