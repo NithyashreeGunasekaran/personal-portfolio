@@ -1,4 +1,6 @@
 # 👋 Hi, I'm Nithyashree Gunasekaran!
+LIVE URL
+https://personal-portfolio-7-qcvr.onrender.com
 
 ### Electronics & Communication Engineering Student | Aspiring Developer | Tech Enthusiast
 
